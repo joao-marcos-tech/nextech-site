@@ -1,289 +1,459 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preload" href="fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <title>NEXTECH · Sites rápidos e bem feitos para pequenos negócios</title>
+    <meta
+      name="description"
+      content="Estúdio web em Nhandeara-SP. Sites institucionais, landing pages e sistemas sob medida para pequenos negócios, com atendimento direto com quem constrói."
+    />
+    <meta name="theme-color" content="#121110" />
+    <link rel="canonical" href="https://nextechwebstudio.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="NEXTECH · Estúdio web" />
+    <meta property="og:description" content="Sites rápidos e bem feitos para pequenos negócios. Atendimento direto com quem constrói." />
+    <meta property="og:url" content="https://nextechwebstudio.netlify.app/" />
+    <meta property="og:image" content="https://nextechwebstudio.netlify.app/img/og.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="index.css" />
-    <title>NEXTECH - Desenvolvimento Web</title>
+    <script src="index.js"></script>
   </head>
   <body>
-    <header>
-      <nav>
-        <a href="#hero" class="logo">
-          <span class="marca-nex">NEX</span><span class="marca-tech">TECH</span>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo" id="topo">
+      <nav class="nav container" aria-label="Principal">
+        <a href="#inicio" class="logo" aria-label="NEXTECH, voltar ao início">
+          <span class="logo-nex">NEX</span><span class="logo-tech">TECH</span>
         </a>
-        <ul class="nav-menu">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-        <button class="menu-toggle" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr">Abrir menu</span>
+          <span class="menu-icone" aria-hidden="true"></span>
         </button>
+        <div class="menu" id="menu">
+          <ul>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#processo">Como funciona</a></li>
+            <li><a href="#perguntas">Perguntas</a></li>
+          </ul>
+          <a
+            class="btn btn-pequeno"
+            href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Vim%20do%20site%20da%20NEXTECH%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+            target="_blank"
+            rel="noopener noreferrer"
+            >Falar no WhatsApp</a
+          >
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="hero">
-        <p class="marca"><span class="marca-nex">NEX</span><span class="marca-tech">TECH</span></p>
-        <p class="marca-sub">DESENVOLVIMENTO WEB</p>
-        <h1>Transformamos ideias em soluções digitais que geram resultados</h1>
-        <p class="subtitle">
-          Desenvolvemos sites, landing pages, sistemas web e automações para empresas que desejam
-          vender mais, organizar processos e crescer com tecnologia.
-        </p>
-        <div class="hero-cta">
-          <a href="#contato" class="btn btn-primary">Solicitar Diagnóstico Gratuito</a>
-          <a href="#portfolio" class="btn btn-secondary">Ver projetos</a>
+
+    <main id="conteudo">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="hero-brilho" aria-hidden="true"></div>
+        <div class="container hero-grade">
+          <div class="hero-texto">
+            <p class="rotulo revelar"><span class="ponto" aria-hidden="true"></span>Estúdio web · Nhandeara-SP</p>
+            <h1 class="revelar">
+              Sites rápidos e <span class="destaque">bem feitos</span> para pequenos negócios.
+            </h1>
+            <p class="hero-sub revelar">
+              Sites institucionais, landing pages e sistemas sob medida. Você fala direto com quem
+              constrói, do primeiro rascunho até o site no ar.
+            </p>
+            <div class="hero-acoes revelar">
+              <a
+                class="btn"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20site."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pedir diagnóstico gratuito
+                <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-contorno" href="#projetos">Ver projetos</a>
+            </div>
+            <ul class="hero-pilares revelar" aria-label="Como os projetos são feitos">
+              <li>Feito para o celular primeiro</li>
+              <li>Leve, sem excesso</li>
+              <li>Segurança configurada</li>
+            </ul>
+          </div>
+
+          <figure class="hero-vitrine revelar" aria-label="Exemplos de projetos da NEXTECH">
+            <div class="janela janela-hero">
+              <div class="janela-barra" aria-hidden="true"><span></span><span></span><span></span></div>
+              <img
+                src="img/demo-agendamento-site.webp"
+                width="1200"
+                height="687"
+                alt="Página inicial da demonstração de agendamento online de uma clínica odontológica fictícia, com o título Sua consulta no horário que cabe no seu dia."
+                fetchpriority="high"
+              />
+            </div>
+            <div class="celular celular-hero">
+              <img
+                src="img/linkbio-celular.webp"
+                width="520"
+                height="816"
+                alt="Página de links da NEXTECH no celular, com botões para orçamento no WhatsApp, diagnóstico gratuito, site e Instagram."
+                loading="lazy"
+              />
+            </div>
+            <figcaption>Projetos de demonstração feitos pela NEXTECH</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section id="credibilidade">
-        <h2>Por que escolher a NEXTECH?</h2>
-        <ul class="credibilidade-lista">
-          <li>Sites rápidos e responsivos</li>
-          <li>Sistemas desenvolvidos sob medida</li>
-          <li>Integrações com WhatsApp e outras plataformas</li>
-          <li>Experiência otimizada para dispositivos móveis</li>
-          <li>Soluções focadas em resultados reais</li>
-          <li>Suporte próximo e atendimento personalizado</li>
-        </ul>
-      </section>
+      <!-- SERVIÇOS -->
+      <section class="secao" id="servicos" aria-labelledby="servicos-titulo">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <p class="rotulo">01 · Serviços</p>
+            <h2 id="servicos-titulo">O que eu construo para o seu negócio</h2>
+            <p class="secao-sub">Cada projeto começa pelo que o seu cliente precisa encontrar, e não por um modelo pronto.</p>
+          </header>
 
-      <section id="sobre">
-        <h2>Tecnologia que simplifica negócios</h2>
-        <p>
-          A NEXTECH Desenvolvimento Web nasceu com o objetivo de ajudar empresas a utilizarem a tecnologia
-          como uma ferramenta de crescimento.
-        </p>
-        <p>
-          Criamos soluções digitais que vão além do design: desenvolvemos sistemas, automações e
-          plataformas que ajudam empresas a economizar tempo, melhorar o atendimento e aumentar sua
-          presença digital.
-        </p>
-        <p>
-          Cada projeto é desenvolvido com foco na necessidade real do cliente, utilizando
-          tecnologias modernas e boas práticas de desenvolvimento.
-        </p>
-      </section>
+          <div class="servicos">
+            <article class="card servico revelar">
+              <svg class="icone" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h26" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="9" r="1" fill="currentColor"/><circle cx="11" cy="9" r="1" fill="currentColor"/></svg>
+              <h3>Sites institucionais</h3>
+              <p>Uma presença online clara e profissional, com as informações que o cliente procura: quem você é, o que faz e como falar com você.</p>
+              <ul class="lista-check">
+                <li>Visual feito para a sua marca</li>
+                <li>Pronto para celular, tablet e computador</li>
+                <li>Botão de WhatsApp e mapa</li>
+                <li>Estrutura pensada para o Google ler bem</li>
+              </ul>
+              <a
+                class="link-seta"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site%20institucional%20para%20minha%20empresa."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pedir orçamento <span aria-hidden="true">→</span></a
+              >
+            </article>
 
-      <section id="servicos">
-        <h2>Serviços</h2>
+            <article class="card servico revelar">
+              <svg class="icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 26V6h22v20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 11h14M9 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="9" y="19" width="8" height="3.5" rx="1.75" fill="currentColor"/></svg>
+              <h3>Landing pages</h3>
+              <p>Uma página com um único objetivo: apresentar uma oferta e levar a pessoa até o contato. Ideal para campanhas e lançamentos.</p>
+              <ul class="lista-check">
+                <li>Texto organizado para a decisão</li>
+                <li>Carregamento rápido para anúncios</li>
+                <li>Formulário ou WhatsApp</li>
+                <li>Medição de cliques, se você quiser</li>
+              </ul>
+              <a
+                class="link-seta"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20landing%20page%20para%20minha%20empresa."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pedir orçamento <span aria-hidden="true">→</span></a
+              >
+            </article>
 
-        <div class="servico-card">
-          <h3>Sites Institucionais</h3>
-          <p>Apresente sua empresa de forma profissional e fortaleça sua presença online.</p>
-          <ul>
-            <li>Design Moderno</li>
-            <li>Responsivo para celulares</li>
-            <li>Integração com WhatsApp e outras plataformas</li>
-            <li>Otimização para mecanismos de busca</li>
-          </ul>
-          <a
-            href="https://wa.me/5517997565260?text=Olá!%20Quero%20um%20orçamento%20de%20site%20institucional%20para%20minha%20empresa."
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Quero isso</a
-          >
-        </div>
+            <article class="card servico revelar">
+              <svg class="icone" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="10" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="18" y="5" width="10" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="18" width="10" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="18" y="23" width="10" height="4" rx="2" fill="currentColor"/></svg>
+              <h3>Sistemas sob medida</h3>
+              <p>Quando a planilha e o caderno não dão mais conta: um painel simples para organizar agenda, pedidos, cadastros ou ordens de serviço.</p>
+              <ul class="lista-check">
+                <li>Painel administrativo com login</li>
+                <li>Agendamentos e reservas</li>
+                <li>Cadastros e relatórios</li>
+                <li>Do jeito que o seu processo funciona</li>
+              </ul>
+              <a
+                class="link-seta"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20sistema%20web%20sob%20medida%20para%20minha%20empresa."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pedir orçamento <span aria-hidden="true">→</span></a
+              >
+            </article>
 
-        <div class="servico-card">
-          <h3>Landing Pages</h3>
-          <p>Páginas criadas para converter visitantes em clientes</p>
-          <ul>
-            <li>Captação de leads</li>
-            <li>Campanhas de tráfego pago</li>
-            <li>Lançamentos</li>
-            <li>Divulgação de serviços</li>
-          </ul>
-          <a
-            href="https://wa.me/5517997565260?text=Olá!%20Quero%20um%20orçamento%20de%20landing%20page%20para%20minha%20empresa."
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Quero isso</a
-          >
-        </div>
-
-        <div class="servico-card">
-          <h3>Sistemas Web sob medida</h3>
-          <p>Automatize processos e centralize informações em um único lugar.</p>
-          <ul>
-            <li>Painéis administrativos</li>
-            <li>Sistemas de gestão</li>
-            <li>Controle de agendamentos</li>
-            <li>Reservas e cadastros</li>
-          </ul>
-          <a
-            href="https://wa.me/5517997565260?text=Olá!%20Quero%20um%20orçamento%20de%20sistema%20web%20sob%20medida%20para%20minha%20empresa."
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Quero isso</a
-          >
-        </div>
-
-        <div class="servico-card">
-          <h3>Automações para WhatsApp e outras plataformas</h3>
-          <p>Reduza tarefas manuais e melhore o atendimento.</p>
-          <ul>
-            <li>Confirmação automática</li>
-            <li>Lembretes</li>
-            <li>Captura de informações</li>
-            <li>Integrações personalizadas</li>
-          </ul>
-          <a
-            href="https://wa.me/5517997565260?text=Olá!%20Quero%20um%20orçamento%20de%20automação%20para%20WhatsApp%20para%20minha%20empresa."
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Quero isso</a
-          >
+            <article class="card servico revelar">
+              <svg class="icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a12 12 0 0 0-10.4 18L4 28l6.2-1.6A12 12 0 1 0 16 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 14l4 4 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h3>Automações</h3>
+              <p>Menos tarefa repetida no dia a dia: mensagens de confirmação, lembretes e dados que chegam organizados sem precisar copiar e colar.</p>
+              <ul class="lista-check">
+                <li>Confirmações e lembretes</li>
+                <li>Captura de informações de contato</li>
+                <li>Integração entre ferramentas</li>
+                <li>Configurado com segurança</li>
+              </ul>
+              <a
+                class="link-seta"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20automa%C3%A7%C3%A3o%20para%20minha%20empresa."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pedir orçamento <span aria-hidden="true">→</span></a
+              >
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="portfolio">
-        <h2>Projetos em Destaque</h2>
-
-        <div class="projeto-card">
-          <p class="projeto-selo">Demonstração online · clínica fictícia</p>
-          <h3>Agendamento Online para Consultório</h3>
-          <p>O paciente escolhe tratamento, profissional e um horário livre pelo celular. A recepção organiza tudo num painel.</p>
-          <p class="projeto-funcionalidades-titulo">Funcionalidades</p>
-          <ul>
-            <li>Horários livres em tempo real, sem marcação duplicada</li>
-            <li>Confirmação pelo WhatsApp e link para o paciente cancelar</li>
-            <li>Painel da recepção com agenda do dia, encaixes e folgas</li>
-          </ul>
-          <a
-            href="https://nextech-demo-agendamento.netlify.app"
-            class="btn btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Ver demonstração</a
-          >
-        </div>
-
-        <div class="projeto-card">
-          <h3>Site Institucional NEXTECH</h3>
-          <p>Este próprio site, desenvolvido com HTML, CSS e JavaScript puros.</p>
-          <p class="projeto-funcionalidades-titulo">Funcionalidades</p>
-          <ul>
-            <li>Design responsivo mobile-first</li>
-            <li>Menu com navegação por âncoras</li>
-            <li>Otimizado para performance</li>
-          </ul>
-        </div>
-        <div class="projeto-card">
-          <h3>Sistema de Ordens de Serviço</h3>
-          <p>Solução para loja de personalização gerenciar pedidos do início ao fim.</p>
-          <p class="projeto-funcionalidades-titulo">Funcionalidades</p>
-          <ul>
-            <li>CRUD completo de ordens de serviços</li>
-            <li>Upload de arquivos</li>
-            <li>Geração de PDF</li>
-            <li>Fluxo de Status do pedido</li>
-          </ul>
-        </div>
-        <div class="projeto-card">
-          <h3>Plataforma Link-in-Bio</h3>
-          <p>Página de links personalizável, arquitetada com potencial multi-tenant.</p>
-          <p class="projeto-funcionalidades-titulo">Funcionalidades</p>
-          <ul>
-            <li>Página de links personalizada por usuário</li>
-            <li>Arquitetura pensada para múltiplos clientes (SaaS)</li>
-          </ul>
+      <!-- DIFERENCIAIS -->
+      <section class="secao secao-faixa" aria-labelledby="dif-titulo">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <p class="rotulo">02 · Por que NEXTECH</p>
+            <h2 id="dif-titulo">Cuidado de estúdio, conversa de gente próxima</h2>
+          </header>
+          <div class="diferenciais">
+            <div class="diferencial revelar">
+              <span class="diferencial-num" aria-hidden="true">/01</span>
+              <h3>Direto com quem constrói</h3>
+              <p>Sem intermediário. A pessoa que entende o seu pedido é a mesma que escreve o código.</p>
+            </div>
+            <div class="diferencial revelar">
+              <span class="diferencial-num" aria-hidden="true">/02</span>
+              <h3>Leve e rápido</h3>
+              <p>Código enxuto, imagens otimizadas e nada de plugin desnecessário. O site abre bem até no 4G.</p>
+            </div>
+            <div class="diferencial revelar">
+              <span class="diferencial-num" aria-hidden="true">/03</span>
+              <h3>Seguro desde o início</h3>
+              <p>HTTPS, cabeçalhos de segurança e boas práticas configurados na entrega, não depois de um problema.</p>
+            </div>
+            <div class="diferencial revelar">
+              <span class="diferencial-num" aria-hidden="true">/04</span>
+              <h3>Acessível</h3>
+              <p>Contraste alto, textos alternativos nas imagens e navegação pelo teclado. Mais gente consegue usar.</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="como-trabalhamos">
-        <h2>Como Trabalhamos</h2>
-        <div class="etapa">
-          <span class="etapa-numero">1</span>
-          <h3>Entendimento</h3>
-          <p>Analisamos a necessidade do seu negócio.</p>
-        </div>
-        <div class="etapa">
-          <span class="etapa-numero">2</span>
-          <h3>Planejamento</h3>
-          <p>Definimos a melhor solução para atingir seus objetivos.</p>
-        </div>
-        <div class="etapa">
-          <span class="etapa-numero">3</span>
-          <h3>Desenvolvimento</h3>
-          <p>Construímos o projeto utilizando tecnologias modernas.</p>
-        </div>
-        <div class="etapa">
-          <span class="etapa-numero">4</span>
-          <h3>Entrega</h3>
-          <p>Realizamos testes, ajustes e publicação</p>
-        </div>
-        <div class="etapa">
-          <span class="etapa-numero">5</span>
-          <h3>Suporte</h3>
-          <p>Acompanhamos o projeto após a entrega.</p>
+      <!-- PROJETOS -->
+      <section class="secao" id="projetos" aria-labelledby="projetos-titulo">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <p class="rotulo">03 · Projetos</p>
+            <h2 id="projetos-titulo">Trabalhos para ver funcionando</h2>
+            <p class="secao-sub">Demonstrações construídas do zero. Os negócios e dados de exemplo são fictícios.</p>
+          </header>
+
+          <article class="projeto projeto-grande revelar">
+            <div class="projeto-midia">
+              <div class="janela">
+                <div class="janela-barra" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img
+                  src="img/demo-agendamento-painel.webp"
+                  width="1200"
+                  height="750"
+                  alt="Painel da recepção da demonstração de agendamento, com a agenda do dia dividida por profissional e uma lista de consultas a confirmar."
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="projeto-texto">
+              <p class="selo">Demonstração · clínica fictícia</p>
+              <h3>Agendamento online para consultório</h3>
+              <p>O paciente escolhe tratamento, profissional e um horário livre pelo celular. A recepção acompanha tudo em um painel.</p>
+              <ul class="lista-check">
+                <li>Horários livres em tempo real, sem marcação duplicada</li>
+                <li>Confirmação pelo WhatsApp e link para o paciente cancelar</li>
+                <li>Painel com agenda do dia, encaixes e folgas</li>
+              </ul>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>PHP</li><li>SQLite</li><li>JavaScript</li>
+              </ul>
+              <a class="btn" href="https://nextech-demo-agendamento.netlify.app" target="_blank" rel="noopener noreferrer">
+                Ver demonstração
+                <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14L14 6M7 6h7v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <div class="projetos-grade">
+            <article class="projeto card revelar">
+              <div class="projeto-midia projeto-midia-celular">
+                <div class="celular">
+                  <img
+                    src="img/linkbio-celular.webp"
+                    width="520"
+                    height="816"
+                    alt="Página de links da NEXTECH aberta no celular."
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <p class="selo">No ar · página da NEXTECH</p>
+              <h3>Plataforma link-in-bio</h3>
+              <p>Página de links com painel para editar, reordenar e destacar botões. Arquitetura pensada para atender vários clientes.</p>
+              <a class="link-seta" href="https://nextech-links.netlify.app" target="_blank" rel="noopener noreferrer">Abrir página <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="projeto card revelar">
+              <div class="projeto-arte" aria-hidden="true">
+                <div class="os-linha"><span class="os-tag os-tag-a">Novo</span><span class="os-barra"></span></div>
+                <div class="os-linha"><span class="os-tag os-tag-b">Produção</span><span class="os-barra os-barra-curta"></span></div>
+                <div class="os-linha"><span class="os-tag os-tag-c">Pronto</span><span class="os-barra os-barra-media"></span></div>
+              </div>
+              <p class="selo">Sistema sob medida</p>
+              <h3>Ordens de serviço</h3>
+              <p>Controle de pedidos do início ao fim para uma loja de personalização.</p>
+              <ul class="lista-check">
+                <li>Cadastro completo das ordens</li>
+                <li>Upload de arquivos e geração de PDF</li>
+                <li>Fluxo de status do pedido</li>
+              </ul>
+            </article>
+
+            <article class="projeto card revelar">
+              <div class="projeto-arte projeto-arte-codigo" aria-hidden="true">
+                <code><span class="c-tag">&lt;main&gt;</span></code>
+                <code>&nbsp;&nbsp;<span class="c-attr">HTML</span> + <span class="c-attr">CSS</span> + <span class="c-attr">JS</span></code>
+                <code>&nbsp;&nbsp;<span class="c-com">// sem framework, sem excesso</span></code>
+                <code><span class="c-tag">&lt;/main&gt;</span></code>
+              </div>
+              <p class="selo">Este site</p>
+              <h3>Site da NEXTECH</h3>
+              <p>Feito com HTML, CSS e JavaScript puros, fontes no próprio servidor e cabeçalhos de segurança configurados.</p>
+              <ul class="lista-check">
+                <li>Responsivo, do celular ao monitor grande</li>
+                <li>Sem rastreadores nem scripts de terceiros</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="diferenciais">
-        <h2>Diferenciais</h2>
-
-        <div class="diferencial-card">
-          <h3>Soluções personalizadas</h3>
-          <p>Cada empresa possui desafios únicos.</p>
-        </div>
-        <div class="diferencial-card">
-          <h3>Desenvolvimento moderno</h3>
-          <p>Projetos rápidos, seguros e escaláveis.</p>
-        </div>
-        <div class="diferencial-card">
-          <h3>Foco em resultados</h3>
-          <p>Tecnologia aplicada para gerar valor ao negócio.</p>
-        </div>
-        <div class="diferencial-card">
-          <h3>Atendimento próximo</h3>
-          <p>Comunicação direta durante todo o projeto.</p>
+      <!-- DIAGNÓSTICO -->
+      <section class="secao" id="diagnostico" aria-labelledby="diag-titulo">
+        <div class="container">
+          <div class="diagnostico revelar">
+            <div class="diagnostico-texto">
+              <p class="rotulo">04 · Diagnóstico gratuito</p>
+              <h2 id="diag-titulo">Quer saber como o seu site está hoje?</h2>
+              <p>
+                Você manda o endereço. Eu meço com o PageSpeed Insights, a ferramenta do Google, e te
+                explico o resultado em linguagem simples: o que está lento, o que atrapalha no celular e
+                o que vale corrigir primeiro.
+              </p>
+              <p class="diagnostico-nota">Sem compromisso. Ainda não tem site? A conversa serve para entender o que faz sentido para o seu negócio.</p>
+              <a
+                class="btn"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20site.%20O%20endere%C3%A7o%20%C3%A9%3A%20"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pedir meu diagnóstico</a
+              >
+            </div>
+            <ol class="diagnostico-passos">
+              <li><span>1</span><div><strong>Você envia o link</strong>Pelo WhatsApp, em uma mensagem.</div></li>
+              <li><span>2</span><div><strong>Eu faço a medição</strong>Velocidade, celular, acessibilidade e boas práticas.</div></li>
+              <li><span>3</span><div><strong>Você recebe o relatório</strong>Com prioridades claras, sem jargão.</div></li>
+            </ol>
+          </div>
         </div>
       </section>
 
-      <section id="cta-final">
-        <h2>Seu negócio está pronto para evoluir?</h2>
-        <p>Vamos conversar sobre como a tecnologia pode ajudar sua empresa a crescer.</p>
-        <a href="#contato" class="btn btn-primary">Solicite um diagnóstico gratuito</a>
+      <!-- PROCESSO -->
+      <section class="secao" id="processo" aria-labelledby="processo-titulo">
+        <div class="container">
+          <header class="secao-topo revelar">
+            <p class="rotulo">05 · Como funciona</p>
+            <h2 id="processo-titulo">Do primeiro “oi” ao site no ar</h2>
+          </header>
+          <ol class="etapas">
+            <li class="etapa revelar"><span class="etapa-num">01</span><h3>Conversa</h3><p>Entendo o seu negócio, o seu cliente e o que o site precisa resolver.</p></li>
+            <li class="etapa revelar"><span class="etapa-num">02</span><h3>Proposta</h3><p>Você recebe o escopo, o valor e o prazo combinados antes de começar.</p></li>
+            <li class="etapa revelar"><span class="etapa-num">03</span><h3>Construção</h3><p>Desenvolvo e mostro o andamento. Você acompanha e pede ajustes.</p></li>
+            <li class="etapa revelar"><span class="etapa-num">04</span><h3>Publicação</h3><p>Testes no celular e no computador, ajustes finais e o site no ar.</p></li>
+            <li class="etapa revelar"><span class="etapa-num">05</span><h3>Acompanhamento</h3><p>Suporte depois da entrega e manutenção mensal, se você quiser.</p></li>
+          </ol>
+        </div>
       </section>
 
-      <section id="contato">
-        <h2>Contato</h2>
-        <p>Fale diretamente comigo e vamos conversar sobre o seu projeto.</p>
-        <ul class="contato-lista">
-          <li><a href="mailto:nextechwebstudio@gmail.com">E-mail</a></li>
-          <li>
-            <a
-              href="https://wa.me/5517997565260?text=Olá!%20Vim%20do%20site%20da%20NEXTECH%20e%20gostaria%20de%20um%20orçamento."
-              >WhatsApp</a
-            >
-          </li>
-        </ul>
+      <!-- PERGUNTAS -->
+      <section class="secao" id="perguntas" aria-labelledby="faq-titulo">
+        <div class="container faq-grade">
+          <header class="secao-topo revelar">
+            <p class="rotulo">06 · Perguntas</p>
+            <h2 id="faq-titulo">Dúvidas comuns</h2>
+            <p class="secao-sub">Não achou a sua? Pergunte no WhatsApp.</p>
+          </header>
+          <div class="faq revelar">
+            <details>
+              <summary>Quanto custa um site?</summary>
+              <p>Depende do tamanho e das funções. Depois de uma conversa rápida, você recebe um orçamento com tudo o que está incluso.</p>
+            </details>
+            <details>
+              <summary>Quanto tempo leva?</summary>
+              <p>O prazo é combinado na proposta, de acordo com o que o projeto precisa. Você sabe a data antes de começar.</p>
+            </details>
+            <details>
+              <summary>Preciso já ter domínio e hospedagem?</summary>
+              <p>Não. Eu te ajudo a escolher e a configurar o que fizer sentido para o seu caso.</p>
+            </details>
+            <details>
+              <summary>Consigo mudar o site depois?</summary>
+              <p>Sim. Pequenas atualizações podem entrar na manutenção mensal. Se você quiser editar sozinho, dá para incluir um painel no projeto.</p>
+            </details>
+            <details>
+              <summary>Atende fora de Nhandeara?</summary>
+              <p>Sim. O atendimento é feito pelo WhatsApp e por e-mail, então a distância não atrapalha.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="secao" id="contato" aria-labelledby="contato-titulo">
+        <div class="container">
+          <div class="contato revelar">
+            <div class="hero-brilho contato-brilho" aria-hidden="true"></div>
+            <p class="rotulo">Vamos conversar</p>
+            <h2 id="contato-titulo">Tem um projeto em mente?</h2>
+            <p>Me conte o que você precisa. Eu respondo pessoalmente.</p>
+            <div class="hero-acoes contato-acoes">
+              <a
+                class="btn"
+                href="https://wa.me/5517997565260?text=Ol%C3%A1!%20Vim%20do%20site%20da%20NEXTECH%20e%20gostaria%20de%20um%20or%C3%A7amento."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Chamar no WhatsApp</a
+              >
+              <a class="btn btn-contorno" href="mailto:nextechwebstudio@gmail.com">nextechwebstudio@gmail.com</a>
+            </div>
+            <p class="contato-fone">(17) 99756-5260</p>
+          </div>
+        </div>
       </section>
     </main>
-    <footer>
-      <p class="footer-marca">
-        <span class="marca-nex">NEX</span><span class="marca-tech">TECH</span>
-      </p>
-      <p class="marca-sub">DESENVOLVIMENTO WEB</p>
-      <p class="footer-tagline">Sites &bull; Landing Pages &bull; Sistemas Web &bull; Automações</p>
-      <ul class="footer-redes">
-        <li><a href="https://www.facebook.com/share/1C4meRafsn/">Facebook</a></li>
-        <li><a href="https://www.instagram.com/nextech.webstudio/">Instagram</a></li>
-      </ul>
-      <p class="footer-localizacao">Nhandeara - SP</p>
-      <p>&copy; Todos os direitos reservados - 2026</p>
+
+    <footer class="rodape">
+      <div class="container rodape-grade">
+        <div>
+          <a href="#inicio" class="logo"><span class="logo-nex">NEX</span><span class="logo-tech">TECH</span></a>
+          <p class="rodape-desc">Estúdio web para pequenos negócios.<br />Nhandeara · SP</p>
+        </div>
+        <nav aria-label="Rodapé">
+          <ul class="rodape-links">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#diagnostico">Diagnóstico gratuito</a></li>
+            <li><a href="#perguntas">Perguntas</a></li>
+          </ul>
+        </nav>
+        <ul class="rodape-links">
+          <li><a href="https://www.instagram.com/nextech.webstudio/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1C4meRafsn/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://nextech-links.netlify.app" target="_blank" rel="noopener noreferrer">Todos os links</a></li>
+        </ul>
+      </div>
+      <div class="container rodape-base">
+        <p>© <span id="ano">2026</span> NEXTECH. Todos os direitos reservados.</p>
+        <a href="#inicio" class="link-seta">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
     </footer>
-    <script src="index.js"></script>
   </body>
 </html>
