@@ -11,3 +11,7 @@
 # Fontes não mudam: cache de 1 ano no navegador.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Imagens otimizadas: cache de 1 semana (troque o nome do arquivo se mudar a imagem).
+/img/*
+  Cache-Control: public, max-age=604800
